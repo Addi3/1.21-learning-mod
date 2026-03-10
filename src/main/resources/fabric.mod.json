@@ -19,7 +19,10 @@
 			"com.addie.Verdanium"
 		],
 		"fabric-datagen": [
-			"com.addie.VerdaniumDataGenerator"
+			"com.addie.datagen.VerdaniumDataGenerator"
+		],
+		"client": [
+			"com.addie.client.VerdaniumClient"
 		]
 	},
 	"mixins": [

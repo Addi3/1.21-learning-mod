@@ -1,0 +1,28 @@
+{
+	"parent": "minecraft:item/handheld",
+	"textures": {
+		"layer0": "verdanium:item/long_sword_handheld"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [55, 90, 0],
+			"translation": [0, 9, 3],
+			"scale": [1.5, 1.5, 1.5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-30, 90, 0],
+			"translation": [0, 9, 3],
+			"scale": [1.5, 1.5, 1.5]
+		},
+		"firstperson_righthand": {
+			"rotation": [25, 90, 0],
+			"translation": [0, 5.75, 0.75],
+			"scale": [1.5, 1.5, 1.5]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-58, 90, 0],
+			"translation": [0, 5.75, 0.75],
+			"scale": [1.5, 1.5, 1.5]
+		}
+	}
+}
